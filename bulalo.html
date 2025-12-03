@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bulalo: The Comfort of Beef</title>
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <script src="js/bootstrap.min.js"></script>
+    <style>
+        body {
+            background-color: #f6f6f6;
+            color: #333;
+        }
+
+        .header-text {
+            color: #2a2a2a;
+        }
+
+        .section-header {
+            color: #2a2a2a;
+            border-bottom: 3px solid #66C670;
+        }
+
+        .highlight-text {
+            color: #6bbd74;
+            font-weight: bold;
+        }
+
+        .tip-box {
+            background-color: #ADEBB3;
+            border-radius: 8px;
+            padding: 1rem;
+            color: #2a2a2a;
+            font-weight: bold;
+        }
+
+        .footer-custom {
+            background-color: #ADEBB3;
+        }
+
+        .footer-link {
+            color: #1a1a1a;
+        }
+
+        .footer-link:hover {
+            color: #000000;
+            text-decoration: underline;
+        }
+
+        .carousel-small {
+            max-width: 65%;
+            margin: auto;
+        }
+
+        .carousel-item img {
+            object-fit: cover;
+            height: 600px;
+        }
+
+        @media (max-width: 576px) {
+            .carousel-item img {
+                height: 250px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg rounded-3" style="background-color: #ADEBB3;">
+            <div class="container-fluid">
+                <a class="navbar-brand" href="index.html">
+                    <img src="Logo/Golden.png" alt="logo" width="40" height="30">
+                </a>
+                <a class="navbar-brand" href="index.html">Simple Spoon</a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                    <li class="nav-item">
+                    <a class="nav-link active" aria-current="page" href="index.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                    <a class="nav-link" href="Recipe.html">Recipes</a>
+                    </li>
+                    <li class="nav-item">
+                    <a class="nav-link" href="about.html">About us</a>
+                    </li>
+                   <li class="nav-item">
+                    <a class="nav-link" href="contact.html">Contact</a>
+                    </li>
+                </ul>
+                </div>
+            </div>
+        </nav>
+        <hr>
+
+    <div class="container">
+        <br>
+        <header class="text-center py-5 header-bg rounded-3">
+            <div id="carouselExampleIndicators" class="carousel slide carousel-small">
+                <div class="carousel-indicators">
+                    <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+                    <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="1" aria-label="Slide 2"></button>
+                    <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="2" aria-label="Slide 3"></button>
+                </div>
+                <div class="carousel-inner">
+                    <div class="carousel-item active">
+                    <img src="images/bulalo1.jpg" class="d-block w-65 img-fluid rounded-3" alt="Bulalo 1">
+                    </div>
+                    <div class="carousel-item">
+                    <img src="images/bulalo2.png" class="d-block w-65 img-fluid rounded-3" alt="Bulalo 2">
+                    </div>
+                    <div class="carousel-item">
+                    <img src="images/bulalo3.jpg" class="d-block w-65 img-fluid rounded-3" alt="Bulalo 3">
+                    </div>
+                </div>
+                <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="prev">
+                    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Previous</span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="next">
+                    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Next</span>
+                </button>
+                </div>
+            <h1 class="display-4 header-text">Bulalo: The Comfort of Beef</h1>
+            <p class="lead header-text">A hearty Filipino beef shank soup with bone marrow, perfect for cool evenings.</p>
+            <a href="#recipes">
+                <button class="btn" style="background-color: #ADEBB3; color: #2a2a2a;">Jump to Recipes</button>
+            </a>
+        </header>
+    
+        <section class="container my-5 p-4 bg-white rounded shadow-sm border-start border-5 border-success">
+            <img src="Logo/true.png" alt="true" class="section-header img-fluid">
+            <p>
+                Bulalo is a traditional Filipino dish made from beef shank and bone marrow, slow-cooked to create a rich, flavorful broth.
+            </p>
+            <p>
+                The dish is deeply connected to the cooler climate of the <span class="highlight-text">Tagaytay region</span> where it originated. 
+                It combines tender beef, vegetables, and savory broth for the ultimate comfort food experience.
+            </p>
+
+            <p><span class="highlight-text">A Comforting, Hearty Dish</span></p>
+            <p>
+                It’s the perfect dish for cool weather, enjoyed with family and friends, usually paired with rice and dipping sauces.
+            </p>
+        </section>
+    
+        <section class="container my-5 p-4 bg-white rounded shadow-sm border-start border-5 border-success" id="recipes">
+            <img src="Logo/bulalo.png" alt="bulalo" class="section-header img-fluid">
+
+            <h3>Ingredients</h3>
+            <ul>
+                <li>1.5 lbs (700g) beef shank with bone marrow</li>
+                <li>1 onion, quartered</li>
+                <li>2 tomatoes, quartered</li>
+                <li>1 corn on the cob, cut into pieces</li>
+                <li>2 medium potatoes, peeled and sliced</li>
+                <li>1 bunch pechay (bok choy) or cabbage</li>
+                <li>1 bunch string beans (sitaw), cut into lengths</li>
+                <li>1 tablespoon fish sauce (patis)</li>
+                <li>8 cups water</li>
+                <li>Salt and pepper to taste</li>
+            </ul>
+
+            <h3>How to Cook It</h3>
+            <ol>
+                <li><span class="highlight-text">Boil the Beef:</span> In a large pot, add beef shank and water. Boil and skim off the impurities.</li>
+                <li><span class="highlight-text">Add Aromatics:</span> Add onion and tomatoes, then simmer for 1.5 to 2 hours or until the beef is tender.</li>
+                <li><span class="highlight-text">Add Vegetables:</span> Add corn, potatoes, and string beans. Simmer for another 10 minutes.</li>
+                <li><span class="highlight-text">Season the Broth:</span> Add fish sauce, salt, and pepper to taste.</li>
+                <li><span class="highlight-text">Finish:</span> Add pechay and simmer until just wilted.</li>
+                <li><span class="highlight-text">Serve:</span> Serve hot with rice and a dipping sauce of fish sauce with calamansi and chili.</li>
+            </ol>
+
+            <h3 class="text-center">TUTORIAL</h3>
+
+            <div class="ratio ratio-16x9" style="max-width: 65%; margin: auto;">
+                <iframe src="https://www.youtube.com/embed/?v=H45f4e5I1l4" title="YouTube video" allowfullscreen class="rounded-4"></iframe>
+            </div>
+            <br>
+            <div class="tip-box">
+                <i>Cooking Tip: The longer you simmer, the more flavorful the broth becomes!</i>
+            </div>
+        </section>
+
+    </div>
+   
+ <hr>
+
+    <footer class="footer-custom text-dark pt-5 pb-4">
+    <div class="container text-center text-md-start">
+        <div class="row text-center text-md-left">
+
+            <div class="col-md-3 col-lg-3 col-xl-3 mx-auto mt-3">
+                <h5 class="text-uppercase mb-4 font-weight-bold">Company</h5>
+                <p><a href="#" class="footer-link text-decoration-none">About</a></p>
+                <p><a href="#" class="footer-link text-decoration-none">Careers</a></p>
+                <p><a href="#" class="footer-link text-decoration-none">Blog</a></p>
+            </div>
+
+            <div class="col-md-3 col-lg-3 col-xl-3 mx-auto mt-3">
+                <h5 class="text-uppercase mb-4 font-weight-bold">Support</h5>
+                <p><a href="#" class="footer-link text-decoration-none">Help Center</a></p>
+                <p><a href="#" class="footer-link text-decoration-none">Contact</a></p>
+                <p><a href="#" class="footer-link text-decoration-none">FAQs</a></p>
+            </div>
+
+            <div class="col-md-3 col-lg-3 col-xl-3 mx-auto mt-3">
+                <h5 class="text-uppercase mb-4 font-weight-bold">Follow Us</h5>
+                <a href="#" class="footer-link me-4"><i class="bi bi-facebook"></i></a>
+                <a href="#" class="footer-link me-4"><i class="bi bi-twitter"></i></a>
+                <a href="#" class="footer-link me-4"><i class="bi bi-instagram"></i></a>
+            </div>
+
+        </div>
+
+        <hr class="mb-4">
+
+        <div class="text-center">
+            &copy; 2025 Simple Spoon
+        </div>
+    </div>
+</footer>
+</body>
+</html>
